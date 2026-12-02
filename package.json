@@ -1,0 +1,13 @@
+{
+  "name": "casino-online-gatos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor del casino online de Solo un juego de gatos",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "fast": "CASINO_FAST=1 node server.js"
+  },
+  "engines": { "node": ">=18" }
+}
